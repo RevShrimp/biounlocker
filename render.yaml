@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: biounlock-relay
+    runtime: node
+    plan: free
+    rootDir: relay-server
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: RELAY_TOKEN
+        generateValue: true

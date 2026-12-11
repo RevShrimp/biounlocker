@@ -1,0 +1,16 @@
+{
+  "name": "biounlock-relay-server",
+  "version": "1.0.0",
+  "description": "Zero-trust WebSocket relay server for BioUnlock (Android <-> Windows)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
